@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.rings {
+    position: relative;
+    width: 580px;
+    height: 240px;
+}
+
+
+.ring {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    border: 12px solid;
+    border-radius: 50%;
+    /*box-sizing: border-box;*/
+}
+
+.blue {
+    border-color: blue;
+    left: 0;
+    top: 0;
+}
+
+.black {
+    border-color: black;
+    left: 190px;
+    top: 0;
+}
+
+.red {
+    border-color: red;
+    left: 380px;
+    top: 0;
+}
+
+.yellow {
+    border-color: yellow;
+    left: 95px;
+    top: 80px;
+}
+
+.green {
+    border-color: green;
+    left: 285px;
+    top: 80px;
+}
