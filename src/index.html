@@ -1,21 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="shortcut icon" href="../pic/rings3.png" type="image/x-icon">
-  <link rel="stylesheet" href="../CSS/style.css">
-  <title>Olympic rings</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../pic/rings3.png" type="image/x-icon">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <title>Olympic rings</title>
 
 </head>
 <body>
-<div class="rings">
-  <div class="ring blue"></div>
-  <div class="ring black"></div>
-  <div class="ring red"></div>
-
-  <div class="ring yellow"></div>
-  <div class="ring green"></div>
+<div class="top-rings">
+    <div class="ring blue"></div>
+    <div class="ring black"></div>
+    <div class="ring red"></div>
+</div>
+<div class="bottom-rings">
+    <div class="ring yellow"></div>
+    <div class="ring green"></div>
 </div>
 </body>
 </html>
+
+<!--Thanks for sending the link. Your HTML structure is clear:
+ you used five separate rings, a shared ring class, and separate colour classes.
+ The circles are created correctly with width, height, border, and border-radius: 50%.-->
+<!--However, the task required the rings not to overlap.
+ Your current layout uses Flexbox and absolute positioning, which we have not covered yet,
+ and the lower rings overlap the top row. Please try a simpler version using two rows,
+ display: inline-block, text-align: center, and normal positive margins.
+ You can also remove the commented-out box-sizing line.-->
